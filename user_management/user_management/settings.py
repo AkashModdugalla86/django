@@ -11,6 +11,7 @@ https://docs.djangoproject.com/en/6.0/ref/settings/
 """
 
 from pathlib import Path
+import os 
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -119,3 +120,10 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
 STATIC_URL = "static/"
+
+DEFAULT_AUTO_FIELD ="django.db.models.BigAutoField"
+
+#import os in the top level
+MEDIA_ROOT=os.path.join(BASE_DIR,"media")#it is used to create medai folder in root level
+
+MEDIA_URL="/media/" #to fetch data from media folder "/media/"-> we can give any name

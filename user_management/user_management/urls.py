@@ -17,8 +17,19 @@ Including another URLconf
 
 from django.contrib import admin
 from django.urls import path
-from user_app.views import Signup
+from user_app.views import Signup,uploadProduct,fetchProducts
+from django.conf import settings
+from django.conf.urls.static import static
+
 urlpatterns = [
     path("admin/", admin.site.urls),
-    path("",Signup,name="Signup_link")
+    path("",Signup,name="Signup_link"),
+    path("products/",uploadProduct,name="product_link"),
+    path("list/",fetchProducts,name="product_list.html")
 ]
+
+if settings.DEBUG:
+    urlpatterns=urlpatterns+static(
+    settings.MEDIA_URL,
+    document_root= settings.MEDIA_ROOT
+    )

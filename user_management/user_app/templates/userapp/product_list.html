@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <center>
+        <h1>product list</h1>
+    </center>
+    {% for i in products %}
+    <h1>Product_ID: {{i.id}}</h1>
+    <h3>Product Name: {{i.name}} </h3>
+    <img src={{i.prduct_image.url}} alt="">
+    {% endfor %}
+</body>
+
+</html>
