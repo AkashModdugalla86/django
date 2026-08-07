@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email-sender</title>
+</head>
+<body>
+    <center><h1>Email integration</h1>
+    <form method="post">
+        {% csrf_token %} 
+        <input type="email" name="a" placeholder="Enter Receiver Mail"><br>
+        <textarea name="b" id="" placeholder="Enter Message" required></textarea> <br>
+        <button type="submit">Send Email</button>
+    </form></center>
+</body>
+</html>
